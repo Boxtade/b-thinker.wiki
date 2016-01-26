@@ -1,1 +1,1 @@
-http://boxtade.com/b-thinker
+http://boxtade.net/b-thinker
