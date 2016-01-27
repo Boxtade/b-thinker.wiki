@@ -1,3 +1,5 @@
+V 0.0.0
+
 v 0.0.1
 -------
 * Add a new reminder with cross button.
