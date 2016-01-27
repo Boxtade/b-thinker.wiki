@@ -1,7 +1,7 @@
 v 0.0.0
 -------
 * The main view can to see all reminders.
-* Add new reminder.
+* Add a new reminder.
 * Edit a reminder.
 * Each post have a edit and delete button.
 
